@@ -1,0 +1,6 @@
+tile_size_px: 256
+stride_px: 128
+tissue_filter: brightness_or_saturation_mask
+primary_aggregation: mean
+proposed_network_input_size: 64
+baseline_network_input_size: 224

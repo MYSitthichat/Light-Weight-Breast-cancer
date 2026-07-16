@@ -1,0 +1,16 @@
+# Paths relative to 1_Light-weight/ directory
+project_name: work1_lightweight_idc_bach
+
+idc_root: ../data/IDC/idc-dataset/versions/1/IDC
+# Scan all pre-packaged splits; patient-level re-split ignores these folders
+idc_scan_subdirs:
+  - training
+  - validation
+  - testing
+
+bach_photos_root: ../data/BACH/bach-breast-cancer-histology-images/versions/1/ICIAR2018_BACH_Challenge/ICIAR2018_BACH_Challenge/Photos
+bach_ground_truth_csv: microscopy_ground_truth.csv
+
+metadata_dir: metadata
+splits_dir: splits
+logs_dir: logs

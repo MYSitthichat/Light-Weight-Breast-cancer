@@ -1,0 +1,41 @@
+# Only source code is tracked in this repo.
+# Paper drafts, docs, dataset metadata/splits, and results are excluded.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/code/
+!/configs/
+!/requirements.txt
+!/bach_improve/
+
+# bach_improve/ is a nested sub-project: keep only its source, drop its own
+# docs/logs/results (mirrors the top-level rules for the same file types)
+bach_improve/*
+!bach_improve/code/
+!bach_improve/configs/
+!bach_improve/requirements.txt
+!bach_improve/run_phase_a.sh
+
+# Build/cache artifacts anywhere in the source tree
+__pycache__/
+*.pyc
+*.pyo
+
+# No markdown docs/notes inside the source tree either
+code/*.md
+code/**/*.md
+bach_improve/code/*.md
+bach_improve/code/**/*.md
+bach_improve/README.md
+
+# Safety net for any dataset/checkpoint/large binary that might land under code/ or configs/
+*.ckpt
+*.pt
+*.pth
+*.csv
+*.npz
+*.npy
+*.rar
+*.zip
+*.pdf
